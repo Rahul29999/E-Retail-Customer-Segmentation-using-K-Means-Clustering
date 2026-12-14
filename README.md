@@ -292,16 +292,8 @@ Included:
 - unit tests and a GitHub Actions test workflow;
 - `.gitignore` rules to keep local data and generated model artifacts out of Git.
 
-Not included / still required before business deployment:
 
-- no web service, dashboard, scheduled batch orchestration or cloud deployment;
-- no automated drift monitoring, model registry, access control or audit logging;
-- no validated business thresholds or campaign uplift experiment;
-- no guarantee that cluster labels have the same meaning after retraining;
-- no data licensing or privacy review for a particular deployment context.
-
-This is a **reproducible, production-oriented analytics pipeline**, not a deployed
-production service. Validate data quality, segment stability, business outcomes
+This is a **reproducible, production-oriented analytics pipeline**. Validate data quality, segment stability, business outcomes
 and governance requirements before using the output for customer-facing decisions.
 
 ## Tests and CI
