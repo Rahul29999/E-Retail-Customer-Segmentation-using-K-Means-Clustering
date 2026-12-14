@@ -325,6 +325,5 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-**Rahul Sharma**  
-GitHub: [@Rahul29999](https://github.com/Rahul29999)
+**Rahul kumar Sharma**  
 
